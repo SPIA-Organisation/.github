@@ -26,8 +26,9 @@ Access to the detailed working repository is available by invitation.
 
 ## Request further information
 
-- **Private enquiries, briefing papers and expressions of interest:** [Contact Russell Oates, SPIA’s originator, via LinkedIn](https://www.linkedin.com/in/russell-oates-1411889/). Please tell us briefly which aspects of SPIA interest you or which briefing you would like to receive.
+- **Private enquiries, briefing papers and expressions of interest:** Email the SPIA Organisation at [spia.organisation@proton.me](mailto:spia.organisation@proton.me). Please tell us briefly which aspects of SPIA interest you or which briefing you would like to receive. No LinkedIn or GitHub account is required to enquire by email.
+- **LinkedIn:** You can also [contact Russell Oates, SPIA’s originator, via LinkedIn](https://www.linkedin.com/in/russell-oates-1411889/).
 - **General technical questions and suggestions:** [Visit SPIA’s public GitHub Issues](https://github.com/SPIA-Organisation/.github/issues) and select **New issue**. A GitHub account is required to post.
-- **Request access to the working repository:** Contact Russell privately through LinkedIn, including your GitHub username, if you have one, and the nature of your interest. Approved requests will be followed by a GitHub invitation with appropriate access.
+- **Request access to the working repository:** Contact the SPIA Organisation by email or Russell privately via LinkedIn, indicating the nature of your interest and your GitHub username, if you have one. Approved requests will be followed by a GitHub invitation with appropriate access.
 
-Public issues are visible to everyone. Please keep personal or confidential information out of them. Access to private materials is considered individually.
+Public issues are visible to everyone. Please keep personal or confidential information out of them. For private enquiries, share only the information needed to respond to your request. Access to private materials is considered individually.
